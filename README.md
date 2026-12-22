@@ -51,7 +51,7 @@ dotnetup list
 📦 Install the Microsoft Aspire CLI version used by this project:
 
 ```sh
-dotnet tool install -g Aspire.Cli --version 13.6.5
+dotnet tool install -g Aspire.Cli --version 17.0.2
 ```
 
 Ensure the .NET global tools directory is on your PATH, then verify with `aspire --version`.
