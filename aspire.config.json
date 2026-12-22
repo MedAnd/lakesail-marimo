@@ -3,9 +3,11 @@
   "appHost": {
     "path": "apphost.csproj"
   },
+  "sdk": {
+    "version": "17.0.2"
+  },
   "profiles": {
     "http": {
-      "launchBrowser": true,
       "applicationUrl": "http://localhost:18888",
       "environmentVariables": {
         "ASPNETCORE_ENVIRONMENT": "Development",
