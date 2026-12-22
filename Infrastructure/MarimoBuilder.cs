@@ -7,8 +7,8 @@ internal static class MarimoBuilder
     {
         return builder.AddDockerfile("marimo", "./docker/marimo", "Dockerfile")
             .WithImageTag("marimo-aspire")
-            .WithBuildArg("PYSAIL_VERSION", "0.7.3")
-            .WithBuildArg("PYSPARK_VERSION", "4.2.0")
+            .WithBuildArg("PYSAIL_VERSION", "0.8.0")
+            .WithBuildArg("PYSPARK_VERSION", "4.3.0")
             .WithHttpEndpoint(name: "ui", targetPort: 8080, port: 8080)
             .WithEnvironment("SAIL_SPARK_CONNECT_URL", "sc://sail:50051")
             .WithBindMount("./data", "/data")

@@ -13,4 +13,7 @@ WORKDIR /sail-examples
 
 EXPOSE 8080
 
+ENV MARIMO_SERVER_SKIP_UPDATE_CHECK=1
+
+ENTRYPOINT ["env", "-u", "MARIMO_SKIP_UPDATE_CHECK"]
 CMD ["marimo", "edit", "--no-token", "--host", "0.0.0.0", "--port", "8080", "/sail-examples"]
