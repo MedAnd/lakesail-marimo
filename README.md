@@ -66,6 +66,12 @@ aspire start
 
 📡 LakeSail OpenTelemetry support is still experimental with OTLP export (logs, metrics and traces) to the local Microsoft Aspire dashboard enabled. 
 
+Sounding agents in both `sail` and `marimo` send container and host metrics and events through the `otel-collector` resource (OpenTelemetry Collector Contrib `0.167.0`) to the Aspire dashboard. 
+
+Look for `sounding.*` metrics and `sounding.event` logs under the `sounding-agent` telemetry sources. The collector filters full `sounding.tick` samples, which can contain sensitive process and network details. 
+
+Sounding's own dashboard, PostgreSQL, and packet captures are NOT enabled. The collector uses the local dashboard's OTLP gRPC endpoint on port `19217`.
+
 The Spark Connect endpoint is exposed on port `50051`.
 
 ## 📚 References
@@ -73,3 +79,5 @@ The Spark Connect endpoint is exposed on port `50051`.
 - Refer to the [OneLake catalog guide](https://docs.lakesail.com/sail/latest/guide/catalog/onelake.html) in the Sail documentation.
 - Learn more about [Microsoft OneLake](https://learn.microsoft.com/fabric/onelake/onelake-overview).
 - Explore [Sail on GitHub](https://github.com/lakehq/sail) and the [getting started guide](https://docs.lakesail.com/sail/latest/introduction/getting-started/).
+- Learn more about [Sounding](https://famda.github.io/sounding/) and its [Aspire integration](https://famda.github.io/sounding/deployment/aspire/).
+- Learn more about the [OpenTelemetry Collector](https://opentelemetry.io/docs/collector/).

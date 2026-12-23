@@ -9,4 +9,8 @@
     <AssemblyName>LakeSail + Marimo Aspire Recipe</AssemblyName>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Sounding.Aspire.Hosting" Version="2.0.0" />
+  </ItemGroup>
+
 </Project>

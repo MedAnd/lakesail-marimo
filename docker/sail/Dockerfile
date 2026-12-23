@@ -9,4 +9,5 @@ RUN test -n "${PYSAIL_VERSION}" \
         "pysail==${PYSAIL_VERSION}" \
         "pyspark-client==${PYSPARK_VERSION}"
 
-ENTRYPOINT ["/usr/local/bin/sail"]
+COPY --from=famda/sounding:agent-2.0.0 /opt/sounding /opt/sounding
+ENTRYPOINT ["/opt/sounding/run", "/usr/local/bin/sail"]
